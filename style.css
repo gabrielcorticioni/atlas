@@ -2,3 +2,5 @@
 
 /* Keep numeric fields manually editable without spinner controls. */
 input[type="number"]{appearance:textfield;-moz-appearance:textfield}input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.cell{user-select:none}
+
+.pc-download{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:14px;color:#162317;background:#a2de8c;border:1px solid #a2de8c;padding:9px 13px;border-radius:6px;white-space:nowrap}.pc-download:hover{background:#b7eba6}.pc-download:focus-visible{outline:2px solid #b7e2a7;outline-offset:2px}@media(max-width:700px){.header-right{gap:8px}.header-right>.edition{display:none}.pc-download{font-size:12px;padding:7px 10px}.brand small{font-size:9px}}@media(max-width:420px){.brand{gap:8px}.logo{grid-template-columns:repeat(2,12px)}.logo i{height:12px}.brand strong{font-size:25px}}
